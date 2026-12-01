@@ -1,6 +1,6 @@
 /**
  * The Västtrafik commands in a booted EiN, against a stub of Västtrafik's API answering as the real
- * one did when probed (ein/core#1299, ein/core#1482): without a key they say so; with one, a token
+ * one did when probed: without a key they say so; with one, a token
  * is bought once and the stops, lines, departures, positions and the paths of the vehicles' journeys
  * come from the API, each kept so that asking again soon costs no call, the departures and positions
  * saying how long they stay fresh, as long as their settings say; a token Västtrafik stops taking is
