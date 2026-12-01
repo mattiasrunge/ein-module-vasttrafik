@@ -1,6 +1,6 @@
 {
   "name": "vasttrafik",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Västtrafik: when the next tram or bus leaves a stop, where the vehicles are now, and what disrupts them, as dashboard cards, a map layer and commands",
   "license": "MIT",
   "coreApi": "^0.15.59",
